@@ -72,6 +72,10 @@ WatchTowerX, CalcBERT and TaxArb are collaborative projects. For WatchTowerX, my
 <a href="https://github.com/26rao"><img src="https://img.shields.io/badge/GitHub-View%20Contributions-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View GitHub contributions"/></a>
 </p>
 
-<!-- STATIC_CONTRIBUTIONS -->
+<p align="center">
+<img width="98%" src="assets/contribution-snake.svg" alt="Animated contribution snake"/>
+<br/>
+<img width="98%" src="profile-3d-contrib/profile-night-green.svg" alt="3D annual contribution calendar"/>
+</p>
 
 <div align="center"><sub>Design thoughtfully. Build reliably.</sub></div>
