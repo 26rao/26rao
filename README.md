@@ -22,9 +22,6 @@ I build software at the intersection of backend engineering, applied AI and data
 <a href="https://github.com/26rao/TwinMind"><img width="48%" src="assets/twin.svg" alt="TwinMind: Live transcription, contextual suggestions, fact-checking and streaming meeting copilot."/></a>
 <a href="https://github.com/26rao/Smart-Mandate-Retry-Sequencer"><img width="48%" src="assets/mandate.svg" alt="SmartMandate: Explainable recurring payment recovery with attempt-budget allocation and deterministic policy gates."/></a>
 <br/>
-<a href="https://github.com/26rao/QueueLens"><img width="48%" src="assets/queue.svg" alt="QueueLens: Explore the implementation and project documentation."/></a>
-<a href="https://github.com/26rao/EcoLoop_Honeywell_Hackathon"><img width="48%" src="assets/eco.svg" alt="EcoLoop: Hackathon project repository."/></a>
-<br/>
 <img width="48%" src="assets/watch.svg" alt="WatchTowerX: Collaborative surveillance platform; my contribution is the YOLO and MediaPipe detection pipeline."/>
 <a href="https://github.com/DHYEYPATL/CalcBERT"><img width="48%" src="assets/calc.svg" alt="CalcBERT: Collaborative offline transaction categorization with hybrid ML and feedback."/></a>
 <br/>
