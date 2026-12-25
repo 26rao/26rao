@@ -3,7 +3,7 @@
 
 **Computer Science (AI & ML) · Manipal Institute of Technology · 2027**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-29234E?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/neha-j-rao) [![Email](https://img.shields.io/badge/Email-29234E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehajrao26@gmail.com) [![Repositories](https://img.shields.io/badge/Repositories-29234E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/26rao?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-29234E?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nehajrao/) [![Email](https://img.shields.io/badge/Email-29234E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nehajrao26@gmail.com) [![Repositories](https://img.shields.io/badge/Repositories-29234E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/26rao?tab=repositories)
 
 </div>
 
