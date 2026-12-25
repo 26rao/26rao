@@ -87,7 +87,20 @@ Built MERN resident and administration workflows with JWT authentication, RBAC a
 
 [View my GitHub activity](https://github.com/26rao)
 
-<!-- CONTRIBUTION_GRAPHICS: The workflow inserts the generated graphics here after a successful run. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg"/>
+  <img width="100%" alt="Contribution snake" src="./assets/snake.svg"/>
+</picture>
+
+<details>
+<summary>3D contribution calendar</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg"/>
+  <img width="100%" alt="3D contribution calendar" src="./profile-3d-contrib/profile-green-animate.svg"/>
+</picture>
+
+</details>
 
 <div align="center">
 
