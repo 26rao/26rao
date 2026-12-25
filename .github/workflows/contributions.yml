@@ -1,0 +1,36 @@
+name: Static green contributions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: static-contributions
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Publish static calendar
+        run: |
+          test -s profile-3d-contrib/profile-night-green.svg
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('README.md')
+          s = p.read_text()
+          marker = '<!-- STATIC_CONTRIBUTIONS -->'
+          img = '<img width="100%" src="profile-3d-contrib/profile-night-green.svg" alt="Actual annual GitHub contributions"/>'
+          p.write_text(s.replace(marker, img))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md profile-3d-contrib
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh static contribution calendar'
+            git push
+          fi
