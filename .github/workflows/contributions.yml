@@ -1,0 +1,48 @@
+name: Contribution graphics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: contribution-graphics
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: assets/contribution-snake.svg?color_snake=%238ED8E8&color_dots=%23161b22,%230e4429,%23006d32,%2326a641,%2339d353
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Publish graphics after generation
+        run: |
+          test -s assets/contribution-snake.svg
+          test -s profile-3d-contrib/profile-night-green.svg
+          python - <<'PY'
+          from pathlib import Path
+          p = Path('README.md')
+          s = p.read_text()
+          marker = '<!-- STATIC_CONTRIBUTIONS -->'
+          block = '''<p align="center">
+          <img width="98%" src="assets/contribution-snake.svg" alt="Animated contribution snake"/>
+          <br/>
+          <img width="98%" src="profile-3d-contrib/profile-night-green.svg" alt="3D annual contribution calendar"/>
+          </p>'''
+          if marker in s:
+              p.write_text(s.replace(marker, block))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/contribution-snake.svg profile-3d-contrib/profile-night-green.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh contribution graphics'
+            git push
+          fi
